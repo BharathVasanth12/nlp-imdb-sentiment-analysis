@@ -1,0 +1,10 @@
+scikit-learn
+nltk
+joblib
+pandas
+gensim
+sentence-transformers
+optuna
+matplotlib
+streamlit
+tensorflow
