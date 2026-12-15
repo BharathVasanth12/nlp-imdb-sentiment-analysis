@@ -1,0 +1,22 @@
+"IMDB Dataset.csv 18-26-04-961.csv"
+  h_5636401b2999aa 1-50001
+app.py
+  h_5636401b2999aa 1-354
+blog/02-classical-sentiment-analysis.md
+  h_5636401b2999aa 1-333
+playbook.ipynb
+  h_5636401b2999aa 1-6647
+requirments.txt
+  h_5636401b2999aa 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2b2a88a8d8e5b1ef6c4b71c865167635acb5b423",
+  "prompts": {},
+  "humans": {
+    "h_5636401b2999aa": {
+      "author": "BharathVasanth12 <Bharath.vasanthkumar@gmail.com>"
+    }
+  }
+}
